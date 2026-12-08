@@ -1,5 +1,7 @@
 # Rules for worker agents (Freebuff / DeepSeek V4)
 
+> Status: this repo is in planning (M0). The locked core (`zoo/core/`, `scripts/lock.py`, `engine/`) is copied in from genomic-model-zoo at M1, so the layout below does not exist yet. Until then, only edit docs and specs, and only for the task in your spec.
+
 You are a worker on the Genomic Model Zoo. The project manager (Claude) writes
 specs and reviews your work. The owner (Om) approves releases. Follow these
 rules exactly. If a rule blocks your task, stop and say so; do not work around it.
