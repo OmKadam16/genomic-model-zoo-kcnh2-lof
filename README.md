@@ -2,7 +2,9 @@
 
 Open, fast, Rust-served missense model for **KCNH2 (hERG, Kv11.1)** loss of function, linked to long QT syndrome type 2. Research use only.
 
-Status: **planning (M0)**. Nothing is trained yet.
+Status: **model trained, pre-registered test run once, results below** (see `docs/MODEL_CARD.md`).
+
+On 4,394 sealed test variants: AUROC 0.828 vs AlphaMissense 0.792 (+0.036, block CI +0.002 to +0.080, pre-registered outcome WIN). Calibration bar missed narrowly (slope 1.16 vs 0.85-1.15). Scores for all 22,021 missense variants: `release/kcnh2_scores.csv`. Research use only.
 
 - Plan: `specs/001-kcnh2-plan.md`
 - Data inventory (sources, sizes, licences): `docs/kcnh2_data_inventory.md`
