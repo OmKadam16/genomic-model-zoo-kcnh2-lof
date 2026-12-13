@@ -86,7 +86,7 @@ We retrained without residues 1-135 (plus buffers) and scored them: 2,256 varian
 
 ## Files
 - `kcnh2_scores.csv`: all 22,021 variants: `pos, ref, alt, p_abnormal_trafficking, evidence_category, split, in_training, measured_trafficking_pct_wt`.
-- `kcnh2_bundle.json` (4.5 MB): the exported frozen model for the Rust engine (trees, logistic head, stacker, per-position tables, precomputed ESM log-probabilities).
+- `kcnh2_bundle.json.gz`: the exported frozen model for the Rust engine (trees, logistic head, stacker, per-position tables, precomputed ESM log-probabilities); 4.5 MB unzipped. It is stored gzipped, so run `gunzip -k kcnh2_bundle.json.gz` before using the commands below.
 - `parity_reference.csv`: unrounded Python scores for all 22,021 variants, used to check the Rust engine.
 - `figures/`, `results/` (test, PAS, post-hoc baselines, ClinVar JSON), `docs/` (model card, data inventory, benchmarks), `specs/002-prereg.md`, `splits/FROZEN.txt`.
 - `engine/` (Rust source), `mcp_server/kcnh2_server.py`, `scripts/` (training, evaluation, export, figures).
