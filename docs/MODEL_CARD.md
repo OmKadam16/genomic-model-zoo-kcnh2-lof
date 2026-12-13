@@ -34,7 +34,8 @@ Test: 4,394 variants never seen in any form (17.6% abnormal), compared with Alph
 - Variants in `in_training` = 1 have in-sample scores (optimistic). Only the 12 test blocks (`split` = test) and the unmeasured variants are out-of-sample.
 - Trafficking assay only (flow cytometry, HEK293). Variants that traffic normally can still fail to conduct current.
 - AlphaFold structure features come from a single-chain model; contacts between the four subunits are not modelled.
-- Not run: concordance with ClinVar classifications; the 533-variant patch-clamp set (terms not confirmed); formal ClinGen OddsPath calibration (needs clinical controls).
+- ClinVar check (exploratory, 2026-12-12, ClinVar build 261209): 152 KCNH2 missense variants with an out-of-sample score and a pathogenic/likely pathogenic (141) or benign/likely benign (11) label. AUROC: this model 0.998, AlphaMissense 0.994, ESM-1v 0.991, the measured trafficking value itself 0.941. This does **not** show our model is better: with only 11 benign variants every predictor is near the ceiling, and ClinVar labels are partly circular (predictors such as AlphaMissense and this assay's own data feed ClinVar classifications). It only shows the scores do not contradict clinical labels. Data: `data/kcnh2_clinvar_missense.tsv` (NCBI ClinVar, public domain), `scripts/clinvar_concordance.py`.
+- Not run: the 533-variant patch-clamp set (terms not confirmed); formal ClinGen OddsPath calibration (needs enough clinical controls; there are only 11 benign ones).
 - Position 1 (start-loss) and splice effects of the underlying DNA change are not modelled.
 - The test was opened once; any further claims about it need new untouched data.
 
