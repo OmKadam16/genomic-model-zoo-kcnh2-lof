@@ -49,3 +49,10 @@ hERG blocker datasets exist on Hugging Face (scikit-fingerprints/TDC_herg, TDC_h
 ## E. Prior models to benchmark against
 
 AlphaMissense, REVEL, CardioBoost (all quoted in Ng 2022 and the Circulation paper), the GENESIS gene-specific models (KCNH2 included, PMID 35357185), the PAS-domain trafficking ML paper (Univ. Kentucky), evolutionary-coupling trafficking predictor (Front Pharmacol 2022).
+
+## Licence check of MaveDB KCNH2 sets (read from the MaveDB pages, 2026-12-12)
+All three sets below state "License: CC0 (Public domain), no special data usage policies". No email to the authors is needed to use them.
+- urn:mavedb:00001216-a-1 (O'Neill 2024 trafficking, 22,806 variants): the first rows are identical to our training set 00001231-a-2, so this is the same data, not new labels.
+- urn:mavedb:00001230-a-2 (Jiang 2022 automated patch clamp, 76 variants, calibrated OddsPath: normal [0.78, 1.22], abnormal below 0.78): small, different assay. Use as an external check, not training.
+- urn:mavedb:00001229-a-2 (Kozek 2020 trafficking pilot, 231 variants in one 20-residue S5 region, normal threshold 75): small, other lab and normalisation. Use as an external check.
+Still unresolved: the 533-variant patch-clamp table from O'Neill 2024 (supplement terms not seen).
