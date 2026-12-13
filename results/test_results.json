@@ -1,0 +1,79 @@
+{
+ "which": "test",
+ "n_test": 4394,
+ "n_with_AM": 4394,
+ "abnormal_rate": 0.17592171142467,
+ "n_blocks": 12,
+ "auroc_model": 0.8283575077535706,
+ "auroc_alphamissense": 0.7924736864481412,
+ "diff": 0.03588382130542944,
+ "diff_block_ci95": [
+  0.001975231010115186,
+  0.07964289263218037
+ ],
+ "brier_diff_block_ci95": [
+  -0.05819210532901186,
+  -0.02033069413615159
+ ],
+ "delong": {
+  "diff": 0.03588382130542944,
+  "z": 5.279766313013218,
+  "p": 1.2934875015524483e-07
+ },
+ "lownoise": {
+  "n": 2433,
+  "auroc_model": 0.8963221394417882,
+  "auroc_alphamissense": 0.8519255055519372,
+  "diff": 0.044396633889850934
+ },
+ "spearman_model_vs_trafficking": 0.38682269129271013,
+ "spearman_alphamissense_vs_trafficking": 0.33407993622216103,
+ "calibration": {
+  "model": {
+   "slope": 1.160798101455572,
+   "intercept": 0.2964772754639256,
+   "ece": 0.021849013199355196,
+   "brier": 0.10031041130796704
+  },
+  "alphamissense_recalibrated": {
+   "slope": 0.8194350328910225,
+   "intercept": -0.8092221317624221,
+   "ece": 0.10483242767925367,
+   "brier": 0.13967446866658362
+  }
+ },
+ "categories": [
+  {
+   "name": "abnormal strong p>=0.90",
+   "n": 82,
+   "observed_abnormal_rate": 0.9634146341463414
+  },
+  {
+   "name": "abnormal moderate 0.70-0.90",
+   "n": 126,
+   "observed_abnormal_rate": 0.8333333333333334
+  },
+  {
+   "name": "abnormal supporting 0.50-0.70",
+   "n": 130,
+   "observed_abnormal_rate": 0.6307692307692307
+  },
+  {
+   "name": "indeterminate 0.30-0.50",
+   "n": 266,
+   "observed_abnormal_rate": 0.4849624060150376
+  },
+  {
+   "name": "normal supporting 0.15-0.30",
+   "n": 675,
+   "observed_abnormal_rate": 0.23703703703703705
+  },
+  {
+   "name": "normal strong p<0.15",
+   "n": 3115,
+   "observed_abnormal_rate": 0.06998394863563404
+  }
+ ],
+ "verdict_auroc": "WIN",
+ "calibration_pass": false
+}
