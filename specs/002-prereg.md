@@ -1,6 +1,6 @@
-# Pre-registration: KCNH2 loss-of-function model (DRAFT, not frozen)
+# Pre-registration: KCNH2 loss-of-function model (FROZEN 2026-12-12)
 
-Status: DRAFT until Om approves (pass bars set 2026-12-08, awaiting final approval). After approval, record the sha256 of this file and the splits in `splits/FROZEN.txt`; nothing below may change after that.
+Status: FROZEN 2026-12-12 on Om's approval ("freeze"). The sha256 of this file, the splits, the model and the code are recorded in `splits/FROZEN.txt`; nothing below may change after that. The model is `scripts/train_v3.py` (v1 features, stacked calibrated ensemble, base models refit on train+val+buffer), file `models/final_v3.pkl`.
 
 ## Data and split (fixed 2026-12-08)
 - Labels: MaveDB urn:mavedb:00001231-a-2 trafficking scores (% of WT), missense only: 20,683 variants (22,824 total; 1,084 nonsense and 1,057 synonymous excluded from the main fit).
