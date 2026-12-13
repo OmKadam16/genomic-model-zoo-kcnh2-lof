@@ -1,0 +1,16 @@
+[package]
+name = "kcnh2-engine"
+version = "0.1.0"
+edition = "2021"
+description = "Fast Rust engine for the KCNH2 trafficking-loss model (kcnh2_lof_v3): variant in, calibrated probability out. Research use only."
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[profile.release]
+lto = true
+codegen-units = 1

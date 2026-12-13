@@ -44,3 +44,7 @@ Test: 4,394 variants never seen in any form (17.6% abnormal), compared with Alph
 
 ## Licence and attribution
 Code MIT. Labels: MaveDB 00001231-a-2, CC0 (O'Neill et al., Circulation 2024). Structure: AlphaFold DB model AF-Q12809-F1 (CC BY 4.0, Jumper et al. 2021; Varadi et al. 2022). ESM-2 and ESM-1v (MIT, Meta AI). AlphaMissense (Cheng et al. 2023) used only as a baseline.
+
+## Engine and MCP server (M4)
+
+A Rust engine (`engine/`) and an MCP server (`mcp_server/kcnh2_server.py`) serve the frozen v3 model. The engine reproduces the Python model exactly: across all 22,021 missense variants the largest absolute difference in `p_abnormal_trafficking` is 4.4e-16 and no variant changes evidence category. The engine and server do not change any model weight, split or result; every limit stated above (calibration slope 1.16 above the 1.15 bar, assay rather than disease, probabilities that do not transfer to unseen regions) is returned with each MCP reply.
